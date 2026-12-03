@@ -1,0 +1,124 @@
+{
+  "generated_at_utc": "2026-12-03T12:40:42.234885Z",
+  "source": "yahoo+tushare",
+  "trade_date": "2026-12-03",
+  "items": {
+    "上证": {
+      "close": 3664.0215,
+      "pct": -0.1,
+      "date": "2026-12-03",
+      "src": "yahoo",
+      "prev_close": 3667.7551,
+      "prev_date": "2026-12-02",
+      "pct_src": "archive(2026-12-02)"
+    },
+    "深成指": {
+      "close": 11035.2041,
+      "pct": -0.25,
+      "date": "2026-12-03",
+      "src": "yahoo",
+      "prev_close": 11062.4336,
+      "prev_date": "2026-12-02",
+      "pct_src": "archive(2026-12-02)"
+    },
+    "创业板": {
+      "close": 2464.5063,
+      "pct": -0.8,
+      "date": "2026-12-03",
+      "src": "yahoo",
+      "prev_close": 2484.3003,
+      "prev_date": "2026-12-02",
+      "pct_src": "archive(2026-12-02)"
+    },
+    "科创50": {
+      "close": 1383.2032,
+      "pct": -1.04,
+      "date": "2026-12-03",
+      "src": "yahoo",
+      "prev_close": 1397.7426,
+      "prev_date": "2026-12-02",
+      "pct_src": "archive(2026-12-02)"
+    },
+    "沪深300": {
+      "close": 4059.9324,
+      "pct": -0.4,
+      "date": "2026-12-03",
+      "src": "yahoo",
+      "prev_close": 4076.092,
+      "prev_date": "2026-12-02",
+      "pct_src": "archive(2026-12-02)"
+    },
+    "红利低波 512890": {
+      "close": 1.238,
+      "pct": -0.24,
+      "date": "2026-12-03",
+      "src": "yahoo",
+      "prev_close": 1.241,
+      "prev_date": "2026-12-02",
+      "pct_src": "archive(2026-12-02)"
+    },
+    "电力ETF 159611": {
+      "close": 1.028,
+      "pct": -0.19,
+      "date": "2026-12-03",
+      "src": "yahoo",
+      "prev_close": 1.03,
+      "prev_date": "2026-12-02",
+      "pct_src": "archive(2026-12-02)"
+    },
+    "半导体ETF 512480": {
+      "close": 0.841,
+      "pct": -1.41,
+      "date": "2026-12-03",
+      "src": "yahoo",
+      "prev_close": 0.853,
+      "prev_date": "2026-12-02",
+      "pct_src": "archive(2026-12-02)"
+    },
+    "通信ETF 515880": {
+      "close": 0.45,
+      "pct": -0.44,
+      "date": "2026-12-03",
+      "src": "yahoo",
+      "prev_close": 0.452,
+      "prev_date": "2026-12-02",
+      "pct_src": "archive(2026-12-02)"
+    },
+    "科创50ETF 588000": {
+      "close": 1.459,
+      "pct": -1.22,
+      "date": "2026-12-03",
+      "src": "yahoo",
+      "prev_close": 1.477,
+      "prev_date": "2026-12-02",
+      "pct_src": "archive(2026-12-02)"
+    },
+    "A500ETF 159338": {
+      "close": 1.048,
+      "pct": -0.47,
+      "date": "2026-12-03",
+      "src": "yahoo",
+      "prev_close": 1.053,
+      "prev_date": "2026-12-02",
+      "pct_src": "archive(2026-12-02)"
+    },
+    "创业板ETF 159915": {
+      "close": 2.479,
+      "pct": -0.84,
+      "date": "2026-12-03",
+      "src": "yahoo",
+      "prev_close": 2.5,
+      "prev_date": "2026-12-02",
+      "pct_src": "archive(2026-12-02)"
+    },
+    "国航 601111": {
+      "close": 5.88,
+      "pct": 0.68,
+      "date": "2026-12-03",
+      "src": "yahoo",
+      "prev_close": 5.84,
+      "prev_date": "2026-12-02",
+      "pct_src": "archive(2026-12-02)"
+    }
+  }
+}
