@@ -1,124 +1,124 @@
 {
-  "generated_at_utc": "2026-12-17T16:41:28.605416Z",
+  "generated_at_utc": "2026-12-18T16:21:44.697125Z",
   "source": "yahoo+tushare",
-  "trade_date": "2026-12-17",
+  "trade_date": "2026-12-18",
   "items": {
     "上证": {
       "close": NaN,
       "pct": NaN,
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "src": "yahoo",
       "prev_close": NaN,
-      "prev_date": "2026-12-16",
-      "pct_src": "archive(2026-12-16)"
+      "prev_date": "2026-12-17",
+      "pct_src": "archive(2026-12-17)"
     },
     "深成指": {
       "close": NaN,
       "pct": NaN,
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "src": "yahoo",
       "prev_close": NaN,
-      "prev_date": "2026-12-16",
-      "pct_src": "archive(2026-12-16)"
+      "prev_date": "2026-12-17",
+      "pct_src": "archive(2026-12-17)"
     },
     "创业板": {
-      "close": 2366.4714,
-      "pct": 0.31,
-      "date": "2026-12-17",
+      "close": 2338.3894,
+      "pct": -1.19,
+      "date": "2026-12-18",
       "src": "yahoo",
-      "prev_close": 2359.2126,
-      "prev_date": "2026-12-16",
-      "pct_src": "archive(2026-12-16)"
+      "prev_close": 2366.4714,
+      "prev_date": "2026-12-17",
+      "pct_src": "archive(2026-12-17)"
     },
     "科创50": {
-      "close": 1340.1183,
-      "pct": -0.27,
-      "date": "2026-12-17",
+      "close": 1343.896,
+      "pct": 0.28,
+      "date": "2026-12-18",
       "src": "yahoo",
-      "prev_close": 1343.79,
-      "prev_date": "2026-12-16",
-      "pct_src": "archive(2026-12-16)"
+      "prev_close": 1340.1183,
+      "prev_date": "2026-12-17",
+      "pct_src": "archive(2026-12-17)"
     },
     "沪深300": {
-      "close": 3992.5415,
-      "pct": -0.07,
-      "date": "2026-12-17",
+      "close": 3990.696,
+      "pct": -0.05,
+      "date": "2026-12-18",
       "src": "yahoo",
-      "prev_close": 3995.2034,
-      "prev_date": "2026-12-16",
-      "pct_src": "archive(2026-12-16)"
+      "prev_close": 3992.5415,
+      "prev_date": "2026-12-17",
+      "pct_src": "archive(2026-12-17)"
     },
     "红利低波 512890": {
       "close": NaN,
       "pct": NaN,
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "src": "yahoo",
       "prev_close": NaN,
-      "prev_date": "2026-12-16",
-      "pct_src": "archive(2026-12-16)"
+      "prev_date": "2026-12-17",
+      "pct_src": "archive(2026-12-17)"
     },
     "电力ETF 159611": {
       "close": NaN,
       "pct": NaN,
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "src": "yahoo",
       "prev_close": NaN,
-      "prev_date": "2026-12-16",
-      "pct_src": "archive(2026-12-16)"
+      "prev_date": "2026-12-17",
+      "pct_src": "archive(2026-12-17)"
     },
     "半导体ETF 512480": {
       "close": NaN,
       "pct": NaN,
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "src": "yahoo",
       "prev_close": NaN,
-      "prev_date": "2026-12-16",
-      "pct_src": "archive(2026-12-16)"
+      "prev_date": "2026-12-17",
+      "pct_src": "archive(2026-12-17)"
     },
     "通信ETF 515880": {
       "close": NaN,
       "pct": NaN,
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "src": "yahoo",
       "prev_close": NaN,
-      "prev_date": "2026-12-16",
-      "pct_src": "archive(2026-12-16)"
+      "prev_date": "2026-12-17",
+      "pct_src": "archive(2026-12-17)"
     },
     "科创50ETF 588000": {
       "close": NaN,
       "pct": NaN,
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "src": "yahoo",
       "prev_close": NaN,
-      "prev_date": "2026-12-16",
-      "pct_src": "archive(2026-12-16)"
+      "prev_date": "2026-12-17",
+      "pct_src": "archive(2026-12-17)"
     },
     "A500ETF 159338": {
       "close": NaN,
       "pct": NaN,
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "src": "yahoo",
       "prev_close": NaN,
-      "prev_date": "2026-12-16",
-      "pct_src": "archive(2026-12-16)"
+      "prev_date": "2026-12-17",
+      "pct_src": "archive(2026-12-17)"
     },
     "创业板ETF 159915": {
       "close": NaN,
       "pct": NaN,
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "src": "yahoo",
       "prev_close": NaN,
-      "prev_date": "2026-12-16",
-      "pct_src": "archive(2026-12-16)"
+      "prev_date": "2026-12-17",
+      "pct_src": "archive(2026-12-17)"
     },
     "国航 601111": {
       "close": NaN,
       "pct": NaN,
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "src": "yahoo",
       "prev_close": NaN,
-      "prev_date": "2026-12-16",
-      "pct_src": "archive(2026-12-16)"
+      "prev_date": "2026-12-17",
+      "pct_src": "archive(2026-12-17)"
     }
   }
 }
